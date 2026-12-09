@@ -19,6 +19,23 @@ h2,
 h3 {
   color: var(--marca-primario);
   font-family: var(--marca-fuente-titulos);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h1 {
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.025em;
+}
+
+h3.card-title {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
 }
 
 .navbar {
@@ -29,7 +46,53 @@ h3 {
 .navbar-brand {
   color: var(--marca-primario);
   font-family: var(--marca-fuente-titulos);
+  font-size: 1.5rem;
   font-weight: 700;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(164, 198, 57, 0.18), transparent 38%),
+    var(--marca-fondo);
+}
+
+.hero .lead {
+  max-width: 34rem;
+  font-size: clamp(1.125rem, 2.2vw, 1.35rem);
+  line-height: 1.65;
+}
+
+.hero img,
+#acerca img {
+  display: block;
+  width: 100%;
+  box-shadow: 0 1.25rem 3rem rgba(31, 43, 32, 0.12);
+}
+
+#catalogo .card {
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgba(31, 43, 32, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+#catalogo .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2rem rgba(31, 43, 32, 0.14);
+}
+
+#catalogo .card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: #e8efd9;
+}
+
+#catalogo .card-body {
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+#acerca {
+  background-color: #edf4e5;
 }
 
 .btn-outline-primary {
@@ -47,4 +110,14 @@ h3 {
 :focus-visible {
   outline: 3px solid var(--marca-secundario);
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #catalogo .card {
+    transition: none;
+  }
+
+  #catalogo .card:hover {
+    transform: none;
+  }
 }
