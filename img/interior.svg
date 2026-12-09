@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Planta tropical de interior</title>
+  <desc id="desc">Ilustración de una monstera frondosa en una matera de terracota.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#f6faf3"/>
+      <stop offset="1" stop-color="#e4efd8"/>
+    </linearGradient>
+    <linearGradient id="pot" x2="0" y2="1">
+      <stop stop-color="#d88d61"/>
+      <stop offset="1" stop-color="#ae603e"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="36" fill="url(#wall)"/>
+  <circle cx="360" cy="228" r="172" fill="#d6e8c0"/>
+  <path d="M360 355V188m0 112-116-104m117 75 112-125m-113 70-12-114m11 193 97-64m-99-9-92-64" fill="none" stroke="#347447" stroke-linecap="round" stroke-width="14"/>
+  <path d="M355 277c-95 0-142-57-128-119 70-5 123 31 128 119Z" fill="#2e6b3f"/>
+  <path d="M365 233c9-83 65-129 135-117 6 70-45 119-135 117Z" fill="#4d8c4c"/>
+  <path d="M359 177c-8-72 26-119 85-130 25 58-5 108-85 130Z" fill="#74a94a"/>
+  <path d="M355 332c-72-4-106-45-99-96 56-2 94 29 99 96Z" fill="#76a84b"/>
+  <path d="M366 307c9-64 53-96 107-87 0 55-39 87-107 87Z" fill="#2e6b3f"/>
+  <path d="M252 352c31 19 67 28 108 28s77-9 108-28l-18 113c-3 20-20 35-40 35H310c-20 0-37-15-40-35l-18-113Z" fill="url(#pot)"/>
+  <path d="M252 355c28 17 64 25 108 25s80-8 108-25" fill="none" stroke="#8e4f36" stroke-linecap="round" stroke-width="12"/>
+  <ellipse cx="360" cy="473" rx="139" ry="13" fill="#2e6b3f" opacity=".12"/>
+</svg>

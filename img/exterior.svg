@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Planta florecida de exterior</title>
+  <desc id="desc">Ilustración de una bugambilia con flores rosadas y hojas verdes.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f6faf3"/>
+      <stop offset="1" stop-color="#e6f0d7"/>
+    </linearGradient>
+    <linearGradient id="pot" x2="0" y2="1">
+      <stop stop-color="#d88d61"/>
+      <stop offset="1" stop-color="#ae603e"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="36" fill="url(#sky)"/>
+  <circle cx="555" cy="112" r="48" fill="#f3d982" opacity=".75"/>
+  <path d="M230 375c73-62 115-133 144-244m-120 153c58 4 108-11 149-48m-118 13c-36-38-68-61-114-70m194-32c57-11 100-31 139-71m-184 145c61 9 109 33 151 73" fill="none" stroke="#39764a" stroke-linecap="round" stroke-width="13"/>
+  <g fill="#4c8b4e">
+    <path d="M292 304c-48 5-78-19-83-60 44-5 73 17 83 60Z"/>
+    <path d="M373 232c-41 22-78 12-98-22 36-22 72-13 98 22Z"/>
+    <path d="M445 166c-30 34-67 38-97 11 26-35 62-39 97-11Z"/>
+    <path d="M375 143c-17-44-3-80 34-99 18 42 5 78-34 99Z"/>
+    <path d="M322 261c-40-25-49-62-26-96 39 22 49 58 26 96Z"/>
+  </g>
+  <g fill="#e987a7">
+    <path d="M195 183c17-30 50-38 79-19-8 34-39 51-79 19Z"/>
+    <path d="M216 181c-24-25-22-58 5-80 29 20 30 54-5 80Z"/>
+    <path d="M224 197c-34 8-61-10-66-43 32-14 61 3 66 43Z"/>
+    <path d="M463 87c10-33 40-48 72-35-1 35-28 57-72 35Z"/>
+    <path d="M478 83c-18-30-9-62 22-77 24 27 17 61-22 77Z"/>
+    <path d="M487 103c-35 0-56-24-52-57 34-7 58 17 52 57Z"/>
+    <path d="M487 301c8-32 37-49 69-38 1 35-25 58-69 38Z"/>
+    <path d="M501 296c-20-28-13-61 16-78 26 25 22 59-16 78Z"/>
+    <path d="M511 314c-35 3-58-19-57-53 33-10 59 12 57 53Z"/>
+  </g>
+  <circle cx="226" cy="193" r="8" fill="#d7a928"/>
+  <circle cx="489" cy="97" r="8" fill="#d7a928"/>
+  <circle cx="510" cy="308" r="8" fill="#d7a928"/>
+  <path d="M234 368c37 21 79 31 126 31s89-10 126-31l-19 97c-4 19-20 32-39 32h-136c-19 0-35-13-39-32l-19-97Z" fill="url(#pot)"/>
+  <path d="M234 370c34 19 76 29 126 29s92-10 126-29" fill="none" stroke="#8e4f36" stroke-linecap="round" stroke-width="11"/>
+  <ellipse cx="360" cy="492" rx="143" ry="11" fill="#2e6b3f" opacity=".12"/>
+</svg>

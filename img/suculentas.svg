@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Colección de suculentas</title>
+  <desc id="desc">Ilustración de una echeveria y un cactus pequeño en macetas.</desc>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1">
+      <stop stop-color="#f6faf3"/>
+      <stop offset="1" stop-color="#e8efd9"/>
+    </linearGradient>
+    <linearGradient id="clay" x2="0" y2="1">
+      <stop stop-color="#d98f63"/>
+      <stop offset="1" stop-color="#a95c3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="36" fill="url(#back)"/>
+  <circle cx="358" cy="225" r="170" fill="#dcebc8"/>
+  <path d="M211 379h151l-16 93c-3 17-17 29-34 29h-51c-17 0-31-12-34-29l-16-93Z" fill="url(#clay)"/>
+  <path d="M211 381h151" stroke="#8f4e35" stroke-linecap="round" stroke-width="10"/>
+  <path d="M258 371c-53-21-66-65-34-106 48 9 67 51 34 106Z" fill="#699f88"/>
+  <path d="M280 369c-43-39-39-85 10-112 41 30 43 75-10 112Z" fill="#4f8d77"/>
+  <path d="M298 365c-22-55 0-96 59-101 25 48 7 87-59 101Z" fill="#83ad7d"/>
+  <path d="M309 368c5-58 42-84 96-59 1 54-31 81-96 59Z" fill="#5b927b"/>
+  <path d="M289 376c-13-58 15-93 74-87 17 52-7 88-74 87Z" fill="#a2c28a"/>
+  <path d="M276 379c-31-48-17-91 39-108 34 43 21 83-39 108Z" fill="#3f7d68"/>
+  <path d="M433 402h104l-12 68c-2 14-14 24-28 24h-24c-14 0-26-10-28-24l-12-68Z" fill="#c77d55"/>
+  <path d="M433 404h104" stroke="#914f38" stroke-linecap="round" stroke-width="8"/>
+  <path d="M485 405V275m0 84c-36 0-49-19-42-49 28-4 43 11 42 49Zm0-36c0-33 14-50 42-47 8 29-7 46-42 47Zm0-31c-24-7-32-24-22-47 23 3 31 20 22 47Zm0-27c4-26 20-37 43-31 1 23-14 35-43 31Z" fill="#4b8c70" stroke="#4b8c70" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+  <path d="M482 296h7m-6 28h7m-6 30h7m13-54 4-5m-4 32 4-5" fill="none" stroke="#dcebc8" stroke-linecap="round" stroke-width="4"/>
+  <ellipse cx="365" cy="494" rx="177" ry="10" fill="#2e6b3f" opacity=".12"/>
+</svg>

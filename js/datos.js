@@ -10,7 +10,7 @@ const items = [
     nombre: 'Monstera',
     categoria: 'interior',
     descripcion: 'Hojas grandes con cortes, muy decorativa.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/interior.svg',
     precio: 65000,
     riego: 'semanal',
     luz: 'luz indirecta'
@@ -20,7 +20,7 @@ const items = [
     nombre: 'Pothos',
     categoria: 'interior',
     descripcion: 'Colgante y resistente, ideal para empezar.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/interior.svg',
     precio: 25000,
     riego: 'semanal',
     luz: 'sombra'
@@ -30,7 +30,7 @@ const items = [
     nombre: 'Sansevieria',
     categoria: 'interior',
     descripcion: 'Purifica el aire y casi no necesita agua.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/interior.svg',
     precio: 35000,
     riego: 'cada 15 días',
     luz: 'sombra'
@@ -40,7 +40,7 @@ const items = [
     nombre: 'Bugambilia',
     categoria: 'exterior',
     descripcion: 'Flores intensas para muros y rejas.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/exterior.svg',
     precio: 40000,
     riego: 'cada 3 días',
     luz: 'sol directo'
@@ -50,7 +50,7 @@ const items = [
     nombre: 'Heliconia',
     categoria: 'exterior',
     descripcion: 'Flor tropical típica del Eje Cafetero.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/exterior.svg',
     precio: 45000,
     riego: 'cada 3 días',
     luz: 'semisombra'
@@ -60,7 +60,7 @@ const items = [
     nombre: 'Hortensia',
     categoria: 'exterior',
     descripcion: 'Flores azules o rosadas en racimos.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/exterior.svg',
     precio: 38000,
     riego: 'diario',
     luz: 'semisombra'
@@ -70,7 +70,7 @@ const items = [
     nombre: 'Echeveria',
     categoria: 'suculentas',
     descripcion: 'Roseta compacta de color verde azulado.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/suculentas.svg',
     precio: 12000,
     riego: 'cada 15 días',
     luz: 'sol directo'
@@ -80,7 +80,7 @@ const items = [
     nombre: 'Aloe vera',
     categoria: 'suculentas',
     descripcion: 'Planta medicinal de hojas carnosas.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/suculentas.svg',
     precio: 15000,
     riego: 'cada 15 días',
     luz: 'sol directo'
@@ -90,7 +90,7 @@ const items = [
     nombre: 'Cactus estrella',
     categoria: 'suculentas',
     descripcion: 'Cactus pequeño con forma de estrella.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/suculentas.svg',
     precio: 10000,
     riego: 'mensual',
     luz: 'sol directo'
@@ -100,7 +100,7 @@ const items = [
     nombre: 'Limón mandarino',
     categoria: 'frutales',
     descripcion: 'Árbol frutal para patio o matera grande.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/frutales.svg',
     precio: 55000,
     riego: 'cada 3 días',
     luz: 'sol directo'
@@ -110,7 +110,7 @@ const items = [
     nombre: 'Guayaba',
     categoria: 'frutales',
     descripcion: 'Frutal resistente de crecimiento rápido.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/frutales.svg',
     precio: 30000,
     riego: 'cada 3 días',
     luz: 'sol directo'
@@ -120,7 +120,7 @@ const items = [
     nombre: 'Aguacate Hass',
     categoria: 'frutales',
     descripcion: 'Plántula injertada lista para sembrar.',
-    imagen: 'img/placeholder.svg',
+    imagen: 'img/frutales.svg',
     precio: 45000,
     riego: 'semanal',
     luz: 'sol directo'

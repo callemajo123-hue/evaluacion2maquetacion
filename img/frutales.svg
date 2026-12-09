@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Árbol frutal</title>
+  <desc id="desc">Ilustración de un árbol frutal con limones maduros en una matera.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#f6faf3"/>
+      <stop offset="1" stop-color="#e5efd6"/>
+    </linearGradient>
+    <linearGradient id="pot" x2="0" y2="1">
+      <stop stop-color="#d68b5e"/>
+      <stop offset="1" stop-color="#aa5e3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="36" fill="url(#bg)"/>
+  <circle cx="360" cy="220" r="174" fill="#d9eac1"/>
+  <path d="M359 373V188m0 115-86-86m88 73 100-105m-101 60-7-116m-12 180-84-50m103-23 89 21" fill="none" stroke="#855537" stroke-linecap="round" stroke-width="19"/>
+  <g fill="#42804b">
+    <circle cx="279" cy="168" r="76"/>
+    <circle cx="358" cy="116" r="83"/>
+    <circle cx="439" cy="170" r="78"/>
+    <circle cx="323" cy="220" r="72"/>
+    <circle cx="408" cy="224" r="70"/>
+  </g>
+  <g fill="#659d4c">
+    <circle cx="297" cy="151" r="47"/>
+    <circle cx="380" cy="124" r="52"/>
+    <circle cx="434" cy="182" r="47"/>
+    <circle cx="334" cy="221" r="42"/>
+  </g>
+  <g fill="#efc846" stroke="#d5a92a" stroke-width="4">
+    <ellipse cx="291" cy="206" rx="18" ry="25" transform="rotate(-28 291 206)"/>
+    <ellipse cx="380" cy="180" rx="18" ry="25" transform="rotate(19 380 180)"/>
+    <ellipse cx="435" cy="237" rx="18" ry="25" transform="rotate(-16 435 237)"/>
+    <ellipse cx="335" cy="137" rx="18" ry="25" transform="rotate(20 335 137)"/>
+  </g>
+  <path d="M252 367c29 18 64 27 108 27s79-9 108-27l-18 99c-3 18-19 32-38 32h-104c-19 0-35-14-38-32l-18-99Z" fill="url(#pot)"/>
+  <path d="M252 369c28 17 64 26 108 26s80-9 108-26" fill="none" stroke="#8e4f36" stroke-linecap="round" stroke-width="11"/>
+  <ellipse cx="360" cy="495" rx="139" ry="10" fill="#2e6b3f" opacity=".12"/>
+</svg>
