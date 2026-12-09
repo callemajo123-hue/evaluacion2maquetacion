@@ -89,55 +89,83 @@ function generarHTML(lista) {
  * Ninguna de estas funciones modifica la lista que recibe.
  * --------------------------------------------------------------- */
 
-// TODO: devuelve solo los elementos de esa categoría.
-// Si categoria es 'todas', devuelve todos.
 function filtrarPorCategoria(lista, categoria) {
+  if (categoria === 'todas') {
+    return [...lista];
+  }
 
+  return lista.filter((item) => item.categoria === categoria);
 }
 
-// TODO: devuelve los elementos cuyo nombre o descripcion contienen el
-// texto, sin importar mayúsculas ni espacios al inicio o al final.
-// Si el texto está vacío, devuelve todos.
 function buscarPorTexto(lista, texto) {
+  const consulta = texto.trim().toLocaleLowerCase('es');
+  if (!consulta) {
+    return [...lista];
+  }
 
+  return lista.filter((item) => (
+    `${item.nombre} ${item.descripcion}`.toLocaleLowerCase('es').includes(consulta)
+  ));
 }
 
-// TODO: devuelve una COPIA ordenada según el criterio:
-//   'nombre-asc'  A a Z por nombre (localeCompare)
-//   'valor-asc'   de menor a mayor según item[configuracion.campoOrden]
-//   'valor-desc'  de mayor a menor
 function ordenarItems(lista, criterio) {
+  const copia = [...lista];
 
+  if (criterio === 'valor-asc') {
+    return copia.sort((a, b) => a[configuracion.campoOrden] - b[configuracion.campoOrden]);
+  }
+
+  if (criterio === 'valor-desc') {
+    return copia.sort((a, b) => b[configuracion.campoOrden] - a[configuracion.campoOrden]);
+  }
+
+  return copia.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
 }
 
-// TODO: aplica las tres funciones anteriores en cadena según el estado
-// ({ categoria, texto, orden }) y devuelve la lista resultante.
 function aplicarFiltros(lista, estadoActual) {
-
+  const porCategoria = filtrarPorCategoria(lista, estadoActual.categoria);
+  const porTexto = buscarPorTexto(porCategoria, estadoActual.texto);
+  return ordenarItems(porTexto, estadoActual.orden);
 }
 
 /* ---------------------------------------------------------------
  * Issue #4 - Eventos (estas sí usan el DOM)
  * --------------------------------------------------------------- */
 
-// TODO: calcula la lista con aplicarFiltros(items, estado), pinta el
-// resultado en #catalogo con innerHTML y actualiza #contador
-// (por ejemplo "Mostrando 5 de 12 resultados").
 function actualizarVista() {
+  const resultados = aplicarFiltros(items, estado);
   const catalogo = document.getElementById('catalogo');
   const contador = document.getElementById('contador');
 
-  catalogo.innerHTML = generarHTML(items);
-  contador.textContent = `Mostrando ${items.length} plantas`;
+  catalogo.innerHTML = generarHTML(resultados);
+  contador.textContent = `Mostrando ${resultados.length} de ${items.length} resultados`;
 }
 
-// TODO: conecta los eventos y pinta por primera vez.
-//   click  en cada botón con data-categoria: actualiza estado.categoria
-//          y aria-pressed ("true" en el elegido, "false" en los demás)
-//   input  en #buscador: actualiza estado.texto
-//   change en #orden: actualiza estado.orden
-// Después de cada cambio llama a actualizarVista().
 function iniciar() {
+  const botones = document.querySelectorAll('[data-categoria]');
+  const buscador = document.getElementById('buscador');
+  const orden = document.getElementById('orden');
+
+  botones.forEach((boton) => {
+    boton.addEventListener('click', () => {
+      estado.categoria = boton.dataset.categoria;
+      botones.forEach((opcion) => {
+        opcion.setAttribute('aria-pressed', String(opcion === boton));
+      });
+      actualizarVista();
+    });
+  });
+
+  buscador.addEventListener('input', (evento) => {
+    estado.texto = evento.currentTarget.value;
+    actualizarVista();
+  });
+
+  orden.addEventListener('change', (evento) => {
+    estado.orden = evento.currentTarget.value;
+    actualizarVista();
+  });
+
   actualizarVista();
 }
 
