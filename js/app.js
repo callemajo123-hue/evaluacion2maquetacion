@@ -34,15 +34,54 @@ const estado = {
 // descriptivo, card-body, un h3 con clase card-title y el nombre,
 // un badge con la categoría, la descripción, el valor de
 // item[configuracion.campoOrden] con su etiqueta, y tus 2 campos propios.
-function crearCard(item) {
+function escaparHTML(valor) {
+  return String(valor).replace(/[&<>"']/g, (caracter) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[caracter]);
+}
 
+function crearCard(item) {
+  const valor = new Intl.NumberFormat('es-CO', {
+    style: 'currency',
+    currency: 'COP',
+    maximumFractionDigits: 0
+  }).format(item[configuracion.campoOrden]);
+
+  return `
+    <article class="card rounded-4 border-0 h-100">
+      <img class="card-img-top" src="${escaparHTML(item.imagen)}" alt="${escaparHTML(`Planta ${item.nombre}`)}">
+      <div class="card-body">
+        <span class="badge rounded-pill text-bg-success mb-2">${escaparHTML(item.categoria)}</span>
+        <h3 class="card-title">${escaparHTML(item.nombre)}</h3>
+        <p class="card-text">${escaparHTML(item.descripcion)}</p>
+        <p class="card-text"><strong>${escaparHTML(configuracion.etiquetaValor)}:</strong> ${escaparHTML(valor)}</p>
+        <dl class="mb-0">
+          <div class="d-flex justify-content-between gap-3">
+            <dt>Riego</dt>
+            <dd class="text-end">${escaparHTML(item.riego)}</dd>
+          </div>
+          <div class="d-flex justify-content-between gap-3">
+            <dt>Luz</dt>
+            <dd class="text-end">${escaparHTML(item.luz)}</dd>
+          </div>
+        </dl>
+      </div>
+    </article>`;
 }
 
 // TODO: devuelve el HTML de TODAS las tarjetas de la lista (map + join).
 // Si la lista está vacía, devuelve un mensaje (por ejemplo un <p>) que
 // diga que no hay resultados.
 function generarHTML(lista) {
+  if (lista.length === 0) {
+    return '<p class="col-12 text-center py-4">No hay plantas que coincidan con tu búsqueda.</p>';
+  }
 
+  return lista.map((item) => crearCard(item)).join('');
 }
 
 /* ---------------------------------------------------------------
@@ -85,7 +124,11 @@ function aplicarFiltros(lista, estadoActual) {
 // resultado en #catalogo con innerHTML y actualiza #contador
 // (por ejemplo "Mostrando 5 de 12 resultados").
 function actualizarVista() {
+  const catalogo = document.getElementById('catalogo');
+  const contador = document.getElementById('contador');
 
+  catalogo.innerHTML = generarHTML(items);
+  contador.textContent = `Mostrando ${items.length} plantas`;
 }
 
 // TODO: conecta los eventos y pinta por primera vez.
@@ -95,7 +138,7 @@ function actualizarVista() {
 //   change en #orden: actualiza estado.orden
 // Después de cada cambio llama a actualizarVista().
 function iniciar() {
-
+  actualizarVista();
 }
 
 // No cambies estas líneas: así el archivo también carga en el verificador,
