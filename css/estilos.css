@@ -1,0 +1,50 @@
+:root {
+  --marca-primario: #2e6b3f;
+  --marca-secundario: #a4c639;
+  --marca-fondo: #f6faf3;
+  --marca-texto: #1f2b20;
+  --marca-fuente: "Nunito", sans-serif;
+  --marca-fuente-titulos: "Quicksand", sans-serif;
+  --bs-body-bg: var(--marca-fondo);
+  --bs-body-color: var(--marca-texto);
+  --bs-body-font-family: var(--marca-fuente);
+}
+
+body {
+  min-width: 320px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--marca-primario);
+  font-family: var(--marca-fuente-titulos);
+}
+
+.navbar {
+  background-color: var(--marca-fondo);
+  border-bottom: 2px solid var(--marca-secundario);
+}
+
+.navbar-brand {
+  color: var(--marca-primario);
+  font-family: var(--marca-fuente-titulos);
+  font-weight: 700;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--marca-primario);
+  --bs-btn-border-color: var(--marca-secundario);
+  --bs-btn-hover-color: var(--marca-texto);
+  --bs-btn-hover-bg: #eaf2d5;
+  --bs-btn-hover-border-color: var(--marca-secundario);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--marca-primario);
+  --bs-btn-active-border-color: var(--marca-primario);
+  --bs-btn-focus-shadow-rgb: 46, 107, 63;
+}
+
+:focus-visible {
+  outline: 3px solid var(--marca-secundario);
+  outline-offset: 3px;
+}
