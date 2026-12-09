@@ -1,58 +1,25 @@
-# Evaluación 2 - Maquetación dinámica (Bootstrap + CSS + JS)
+# Raíz Viva
 
-Ficha 3349882 - Tecnólogo en Análisis y Desarrollo de Software - SENA CDITI.
-Trabajo individual. Cambia este README por la descripción de tu proyecto
-cuando termines (tema, qué hace y cómo verlo).
+Catálogo web de un vivero familiar de Dosquebradas. Explora 12 plantas de
+interior, exterior, suculentas y frutales; filtra por categoría, busca por
+nombre o descripción y ordena por nombre o precio.
 
-## Qué vas a construir
+## Sitio publicado
 
-Un catálogo web para la empresa de tu tema (ver `TEMAS.md`) donde JavaScript construye las
-tarjetas a partir de los datos de `js/datos.js`, y la persona puede filtrar
-por categoría, buscar por texto y ordenar. La apariencia NO la eliges tú: sigue la
-guía de diseño de tu empresa (Manual de marca: colores, fuentes, cómo va la
-página y toda la información que lleva: textos, contacto y los 12 elementos del
-catálogo), aplicada en `css/estilos.css` sobre Bootstrap 5.3.
+https://callemajo123-hue.github.io/evaluacion2maquetacion/
 
-## Archivos
+## Ejecutar localmente
 
-| Archivo | Qué haces ahí |
-|---------|---------------|
-| `index.html` | Estructura semántica, navbar, controles y grilla (issue #2) |
-| `css/estilos.css` | Guía de diseño de tu empresa con variables (issue #1) |
-| `js/datos.js` | Datos de tu tema (issue #1) |
-| `js/app.js` | Tarjetas, filtros, orden y eventos (issues #3 y #4) |
-| `ISSUES.md` | Los 5 issues que debes crear en GitHub |
-| `ENTREGA.md` | Datos de tu entrega (issue #5) |
-| `verificar-evaluacion.js` | Revisa las pautas y calcula tu nota automática. No lo modifiques |
+Abre `index.html` en un navegador o usa Live Server en VS Code.
 
-## Cómo empezar
+## Verificar la actividad
 
-1. Crea en GitHub un repositorio **público** llamado `evaluacion2-maquetacion`, vacío.
-2. Descomprime el zip, entra a la carpeta y súbela:
+Requiere Node.js 18 o superior:
 
-```
-git init -b main
-git add .
-git commit -m "chore: plantilla inicial"
-git remote add origin https://github.com/TU-USUARIO/evaluacion2-maquetacion.git
-git push -u origin main
-```
-
-3. Crea los issues #1 a #5 desde `ISSUES.md`.
-4. Trabaja issue por issue. Cierra cada uno con un commit `closes #n` y haz `git push`.
-5. Activa GitHub Pages: Settings, Pages, Deploy from a branch, `main`, carpeta `/ (root)`.
-
-## Verificar tu avance
-
-```
+```bash
 node verificar-evaluacion.js --sin-api
 ```
 
-Muestra qué pautas cumples, una pista para cada una que falta y tu nota
-automática (puntos ÷ 12, máximo 4.5). Escribe primero tu número de tema en `ENTREGA.md`: el verificador lo usa para
-revisar tu guía de diseño. Las 3 revisiones en línea (repositorio público,
-issues cerrados y Pages) las hace el instructor con su copia del verificador.
-La sustentación vale 0.5.
-
-Para ver la página mientras trabajas, abre `index.html` en el navegador o usa
-la extensión Live Server de VS Code.
+Los datos del catálogo están en `js/datos.js`; la interfaz, las tarjetas y los
+controles están en `js/app.js`. Los estilos y la identidad de marca están en
+`css/estilos.css`.
